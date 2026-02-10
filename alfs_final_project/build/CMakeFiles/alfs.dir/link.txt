@@ -1,0 +1,2 @@
+/usr/bin/ar qc libalfs.a CMakeFiles/alfs.dir/src/scheduler/Scheduler.cpp.o CMakeFiles/alfs.dir/src/scheduler/Cgroup.cpp.o CMakeFiles/alfs.dir/src/scheduler/Event.cpp.o CMakeFiles/alfs.dir/src/utils/Socket.cpp.o CMakeFiles/alfs.dir/src/utils/Config.cpp.o
+/usr/bin/ranlib libalfs.a

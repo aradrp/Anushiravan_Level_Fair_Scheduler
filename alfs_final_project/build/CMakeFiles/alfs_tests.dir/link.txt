@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/alfs_tests.dir/tests/test_main.cpp.o CMakeFiles/alfs_tests.dir/tests/test_runqueue.cpp.o CMakeFiles/alfs_tests.dir/tests/test_scheduler_basic.cpp.o -o alfs_tests  libalfs.a 

@@ -1,0 +1,17 @@
+[
+  {
+    "vtime": 0,
+    "events": [
+      {"action": "CGROUP_CREATE", "cgroupId": "cg1", "cpuShares": 1024, "cpuQuotaUs": 2000, "cpuPeriodUs": 4000, "cpuMask": [0, 1]},
+      {"action": "TASK_CREATE", "taskId": "A", "nice": 0, "cgroupId": "cg1"},
+      {"action": "TASK_CREATE", "taskId": "B", "nice": 0}
+    ]
+  },
+  {"vtime": 1, "events": []},
+  {"vtime": 2, "events": []},
+  {"vtime": 3, "events": []},
+  {"vtime": 4, "events": []},
+  {"vtime": 5, "events": []},
+  {"vtime": 6, "events": []},
+  {"vtime": 7, "events": []}
+]

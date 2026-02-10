@@ -1,0 +1,6 @@
+/mnt/c/Users/arad_/OneDrive/Desktop/Github/Anushiravan_Level_Fair_Scheduler/alfs_final_project/build/CMakeFiles/alfs.dir
+/mnt/c/Users/arad_/OneDrive/Desktop/Github/Anushiravan_Level_Fair_Scheduler/alfs_final_project/build/CMakeFiles/alfs_sched.dir
+/mnt/c/Users/arad_/OneDrive/Desktop/Github/Anushiravan_Level_Fair_Scheduler/alfs_final_project/build/CMakeFiles/alfs_tests.dir
+/mnt/c/Users/arad_/OneDrive/Desktop/Github/Anushiravan_Level_Fair_Scheduler/alfs_final_project/build/CMakeFiles/test.dir
+/mnt/c/Users/arad_/OneDrive/Desktop/Github/Anushiravan_Level_Fair_Scheduler/alfs_final_project/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/arad_/OneDrive/Desktop/Github/Anushiravan_Level_Fair_Scheduler/alfs_final_project/build/CMakeFiles/rebuild_cache.dir
